@@ -1,15 +1,4 @@
 #!/usr/bin/env python3
-"""
-Versión SENCILLA (con input de clave en consola)
-Requisitos: PyJWT (instalar con: pip install PyJWT)
-
-Demuestra:
-  1) Crear JWT HS256 con exp MUY corto
-  2) Validar pidiendo al usuario que ingrese la clave (primero la correcta)
-  3) Validar de nuevo pidiendo otra clave (puede ser incorrecta)
-  4) Esperar y validar expirado (con la clave correcta)
-Incluye: carnet, nombre, curso, sección
-"""
 
 import time
 from datetime import datetime, timedelta, timezone
